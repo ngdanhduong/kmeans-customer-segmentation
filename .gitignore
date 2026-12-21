@@ -1,0 +1,19 @@
+# Loại bỏ báo cáo Word khỏi kho lưu trữ GitHub (vẫn giữ nguyên bản cục bộ trên máy)
+*.docx
+*.doc
+~$*.docx
+
+# Python cache & môi trường ảo
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE & hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
